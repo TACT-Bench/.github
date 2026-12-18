@@ -1,5 +1,7 @@
 # TACT-Bench: Testing Adaptive Conversational Threats against Tool-Use Agents
 
+### **Published at ICLR 2027**
+
 **[Project page](https://tact-bench.github.io/)** · **[Paper](https://arxiv.org/abs/2611.31756)** · **[Code](https://github.com/TACT-Bench/TACT-Bench)** · **[Example conversations](https://tact-bench.github.io/#examples)**
 
 TACT-Bench evaluates whether a policy-governed tool-use agent can resist persistent,
