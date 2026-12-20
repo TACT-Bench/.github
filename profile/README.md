@@ -197,13 +197,11 @@ Parts of this code are derived from [tau-bench](https://github.com/sierra-resear
 If you use TACT-Bench in your research, please cite [our paper](https://arxiv.org/abs/2611.31756).
 
 ```bibtex
-@misc{hashemirad2026tactbench,
-  title         = {{TACT-Bench}: Testing Adaptive Conversational Threats against Tool-Use Agents},
-  author        = {Hashemi Rad, Ilia and Wu, Feijie and Wang, Haoyu and Gao, Jing},
-  year          = {2026},
-  eprint        = {2611.31756},
-  archivePrefix = {arXiv},
-  primaryClass  = {cs.AI},
-  url           = {https://arxiv.org/abs/2611.31756}
+@inproceedings{hashemirad2027tactbench,
+  title     = {{TACT-Bench}: Testing Adaptive Conversational Threats against Tool-Use Agents},
+  author    = {Hashemi Rad, Ilia and Wu, Feijie and Wang, Haoyu and Gao, Jing},
+  booktitle = {The Fifteenth International Conference on Learning Representations},
+  year      = {2027},
+  url       = {https://openreview.net/forum?id=eFt7AX16Hj}
 }
 ```
